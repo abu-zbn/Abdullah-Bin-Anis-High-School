@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Document</title>
+</head>
+<section>
+<header>
+    <h1> مدرسة عبد الله بن أنيس الثانوية</h1> 
+    <nav class="navigation">
+         <ul>
+
+        <li><a href="#3n">عن ثانوية بن انيس</a></li>
+        <li><a href="#mrfg">المرافق التعليمية</a></li>
+    </ul>  
+ </nav>
+
+</header>
+<hr />
+
+
+<section class="hero">
+
+<img class="arrow" src="assets/svg/arrow.svg" alt="arrow" />
+<div class="herosub">
+    <h2 class="name">أنضر الى موقعنا</h2>
+    <h3 class="title">نسعى من أجلكم</h3>
+    <div class="herobtns">
+
+        
+        <iframe class="iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d474660.19647331693!2d39.816581289540125!3d21.65285426879664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c171f6467fa45b%3A0xa36de96a800cc44e!2z2KvYp9mG2YjZitipINi52KjYr9in2YTZhNmHINio2YYg2KPZhtmK2LM!5e0!3m2!1sar!2ssa!4v1777983673725!5m2!1sar!2ssa" width="250" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</div>
+
+<img src="file.svg"width="500" height="330" alt="google maps img" class="file.svg" />
+ 
+</section class="aboutMe" id="3n">
+<div class="textcontainer">
+ <div class="textTitle" >
+ <h2 class="aboutName">أنيس</h2>
+ <h2 class="aboutTitle">عن ثانوية بن</h2>
+ </div>
+    <p class="aboutmePar">
+   تضم مدرسة عبد الله بن أنيس الثانوية 961 طالبًا وقد أتاحت ايضًا لطلابها دورات تعليميه مثل القدرات و التحصيلي  و بفضل من الله ثم جهود مدرسة عبد الله بن أنيس الثانوية
+    وأيضًا جهود طلابها الشغوفين بالعلم حاز العديد من الطلاب على درجات عاليه في القدرات و التحصيلي ولا تقتصر جهودنا على هذه الدورات التعليميه فقط
+    </p>
+</div>
+</section>
+
+</section class="mywarks" id="mrfg">
+<div class="textcontainerwarks">
+<div class="textTitlewarks" >
+<h3 class="mywarksName">التعليمية</h3>
+<h3 class="mywarksTitle">المرافق</h3>
+</div>
+<p class="mywarkspar">
+    تضم مدرسة عبد الله بن أنيس الثانوية 28 فصل دراسي موزع على الثلاث مراحل دراسيه ومعمل للكيمياء ومعملين للحاسب وأكثر من 5 مكاتب اداريه وملعب
+</p>
+</div>
+</section>
+
+<hr />
+<footer>
+    <p>built by khalil.</p>
+</footer>
+
+</body>
+</html>
